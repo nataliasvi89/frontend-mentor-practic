@@ -4,7 +4,7 @@ body {
 
 /* conteiner */
 
-div.card {
+article.card {
   border: 2px solid black;
   border-radius: 20px;
   width: 80%;
@@ -20,16 +20,12 @@ div.card {
 }
 
 /* link */
-img + a {
+nav li  a {
   margin: 20px 0;
   display: inline-block;
 }
 
-p.user, a {
-  font-weight: bold;
-}
-
-.card>a {
+nav li a {
   background-color: gold;
   border-radius: 5px;
   padding: 6px;
@@ -37,16 +33,22 @@ p.user, a {
   color: black;
 }
 
-.card a:hover {
+nav ul a:hover {
   background-color: #1d1c1c;
   color: #fff;
 }
 
-a + p {
+nav>ul {
+  list-style-type: none;
+}
+.content p {
   margin-bottom: 15px;
 }
 
-.card>h1 {
+p.user, a {
+  font-weight: bold;
+}
+.content>h1 {
   margin-bottom: 15px;
   font-size: 25px;
 }
@@ -55,7 +57,7 @@ p + img, .user  {
   display: inline-block;
 }
 
-div.author>img {
+section.author>img {
   margin-right: 20px;
   width: 36px;
   margin-top: 20px;

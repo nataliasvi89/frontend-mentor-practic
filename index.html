@@ -8,18 +8,28 @@
     <title>Document</title>
 </head>
 <body>
-    <div class="card">
-        <img src="images/illustration-article.svg" alt="illustration-article" class="illustration-article">
-            <a href="#">Learning</a>
+    <article class="card">
+        <section class="img-article">
+            <img src="images/illustration-article.svg" alt="illustration-article" class="illustration-article">
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li>
+                        <a href="#">Learning</a>
+                    </li>
+                </ul> 
+            </nav>
+        </section>
+        <section class="content">
         <p>Publishid 
             <time datetime="2023-10-21">21 dec 2023</time>
         </p>
         <h1>HTML & CSS foundation</h1>
         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex delectus accusantium voluptatibus laudantium distinctio aspernatur eaque, obcaecati fugit excepturi tempora?</p>
-        <div class="author">
+        </section>
+        <section class="author">
         <img src="images/image-avatar.webp" alt="avatar">
         <p class="user">Greg Hooper</p>
-        </div>
-    </div>
+        </section>
+    </article>
 </body>
 </html>
