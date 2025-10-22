@@ -20,15 +20,16 @@ div.card {
 }
 
 /* link */
-img + p.link {
+img + a {
   margin: 20px 0;
+  display: inline-block;
 }
 
 p.user, a {
   font-weight: bold;
 }
 
-.card>p>a {
+.card>a {
   background-color: gold;
   border-radius: 5px;
   padding: 6px;
@@ -41,7 +42,7 @@ p.user, a {
   color: #fff;
 }
 
-p + p {
+a + p {
   margin-bottom: 15px;
 }
 
@@ -54,7 +55,7 @@ p + img, .user  {
   display: inline-block;
 }
 
-p + img {
+div.author>img {
   margin-right: 20px;
   width: 36px;
   margin-top: 20px;
