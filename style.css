@@ -8,7 +8,7 @@ article.card {
   border: 2px solid black;
   border-radius: 20px;
   width: 80%;
-  max-width: 400px; 
+  max-width: 25rem; 
   margin: auto;
   margin-top: 10px;
   padding: 25px;
@@ -20,10 +20,7 @@ article.card {
 }
 
 /* link */
-nav li  a {
-  margin: 20px 0;
-  display: inline-block;
-}
+
 
 nav li a {
   background-color: gold;
@@ -31,6 +28,8 @@ nav li a {
   padding: 6px;
   text-decoration: none;
   color: black;
+  margin: 20px 0;
+  display: inline-block;
 }
 
 nav ul a:hover {
@@ -45,7 +44,7 @@ nav>ul {
   margin-bottom: 15px;
 }
 
-p.user, a {
+p.user, nav a {
   font-weight: bold;
 }
 .content>h1 {
